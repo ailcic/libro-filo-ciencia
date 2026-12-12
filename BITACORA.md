@@ -19,12 +19,12 @@ Convenciones del proyecto, para no volver a averiguarlas:
 - El código ejecutable va en cuadernos Jupyter aparte (`cuaderno_NN_tema.ipynb`), fuera de la lista de capítulos, ejecutados a mano y versionados con sus salidas; los capítulos siguen siendo `.md` y el libro no ejecuta código.
 - Los borradores de capítulos que todavía no forman parte del libro se guardan en el directorio con su nombre definitivo (`capitulo_1N_tema.md`) pero no figuran en `_quarto.yml`; se anotan aquí como borradores.
 
-## Estado del manuscrito (al 13 de septiembre de 2026 — versión 0.1)
+## Estado del manuscrito (al 12 de diciembre de 2026 — versión 0.1 más la revisión en curso)
 
 | Cap. | Título breve | Estado |
 |---|---|---|
 | 00 | Notas para empezar: influencias y deudas | escrito — secciones finales completadas 2026-09-13 |
-| 01 | Conocer científicamente | escrito — ampliado 2026-09-06; nota de lecturas y recuadros 2026-09-13 |
+| 01 | Conocer científicamente | escrito — ampliado 2026-09-06; nota de lecturas y recuadros 2026-09-13; §1 y §2 revisados 2026-12-12 |
 | 02 | La indeterminación de la prueba | escrito — ampliado 2026-09-06; nota de lecturas 2026-09-13 |
 | 03 | El giro historicista | reescrito 2026-09-13 |
 | 04 | La explicación científica | escrito — ampliado 2026-09-04; remisiones 2026-09-13 |
@@ -35,6 +35,29 @@ Convenciones del proyecto, para no volver a averiguarlas:
 | 09 | Valores, comunidad y sociedad | escrito — remisiones 2026-09-13 |
 | 10–12 | Estilos de razonamiento; simulación; abstracción e infraestructura | borradores 2026-09-13, fuera del libro |
 | 13–18 | Resto de la segunda parte + epílogo | pendientes |
+
+---
+
+## 2026-12-12 — Capítulo 1: revisión de §1 y §2
+
+**Archivos modificados**
+
+- `capitulo_01_conocer_cientificamente.md` — revisión de autor de las dos primeras secciones (rama `revisando`, commits del 2026-10-18 y del 2026-12-12).
+  - §1: se amplían los ámbitos donde opera la imagen de la ciencia; la pretensión de legislar sobre la ciencia pasa a un comentario propio al final del párrafo sobre la tarea de la disciplina; la imagen teoricocéntrica se vincula con «la leyenda»; se agregan el vínculo con la filosofía de la tecnología y una aclaración sobre a quién se dirige el libro.
+  - §2: comentarios nuevos en el recorrido por Popper, Kant y Peirce (progreso, geometrías no euclidianas, probabilidad e inductivismo, pragmatismo); varios incisos entre rayas se reemplazan por comas, paréntesis o dos puntos.
+  - Quince erratas corregidas en esas dos secciones.
+- `BITACORA.md` — esta entrada y la fila del capítulo 1 en el estado del manuscrito.
+
+**Verificaciones hechas**
+
+- Las claves citadas en el capítulo 1 son las mismas que en la versión 0.1 y todas están en `referencias.bib`.
+- Los títulos y la numeración de las secciones no cambian, de modo que las remisiones de otros capítulos siguen valiendo; §3 a §7 no se tocaron.
+- CI compiló HTML y PDF sin errores con los cambios de redacción, antes de corregir las erratas (PR #1).
+
+**Pendientes que este trabajo dejó planteados**
+
+1. **«La leyenda»** (§1) aparece entre comillas y sin fuente: decidir si lleva cita. Si se refiere a la *Legend* de Kitcher, `kitcher1993advancement` ya está en `referencias.bib`.
+2. La revisión del manuscrito sigue en la rama `revisando`.
 
 ---
 
