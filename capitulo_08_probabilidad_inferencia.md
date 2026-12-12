@@ -1,6 +1,7 @@
 ---
 title: "Capítulo 8. Probabilidad e inferencia: el azar, la estadística y el peso de la evidencia"
 date: "2026-09-13"
+date-modified: "2026-09-13"
 ---
 
 > *La probabilidad es la guía misma de la vida.*

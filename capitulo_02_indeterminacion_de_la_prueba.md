@@ -1,6 +1,7 @@
 ---
 title: "Capítulo 2. La indeterminación de la prueba: holismo, inducción y los límites del empirismo"
 date: "2026-07-06"
+date-modified: "2026-09-13"
 ---
 
 > *Un experimento en física no es simplemente la observación de un fenómeno; es, además, la interpretación teórica de ese fenómeno.*

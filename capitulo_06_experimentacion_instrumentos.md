@@ -1,6 +1,7 @@
 ---
 title: "Capítulo 6. La experimentación y los instrumentos: la vida propia del experimento"
 date: "2026-07-06"
+date-modified: "2026-09-13"
 ---
 
 > *La observación, como fuente primaria de datos, siempre ha formado parte de la ciencia natural, pero no es tan importante.*

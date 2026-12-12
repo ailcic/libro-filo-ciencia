@@ -1,6 +1,7 @@
 ---
 title: "Capítulo 3. El giro historicista: paradigmas, programas y tradiciones de investigación"
-date: "2026-09-13"
+date: "2026-07-06"
+date-modified: "2026-09-13"
 ---
 
 > *La historia, si se la considerase como algo más que un depósito de anécdotas o cronología, podría producir una transformación decisiva de la imagen de la ciencia que ahora nos domina.*

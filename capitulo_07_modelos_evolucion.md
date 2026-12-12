@@ -1,6 +1,7 @@
 ---
 title: "Capítulo 7. Narración, selección y modelo: la explicación evolucionista y los modelos como mediadores"
-date: "2026-09-13"
+date: "2026-07-06"
+date-modified: "2026-09-13"
 ---
 
 > *No hay nada en la biología que tenga sentido si no es a la luz de la evolución.*

@@ -1,6 +1,7 @@
 ---
 title: "Capítulo 9. Valores, comunidad y sociedad: la dimensión social del conocimiento científico"
 date: "2026-07-06"
+date-modified: "2026-09-13"
 ---
 
 > *La objetividad de la ciencia es un asunto social.*

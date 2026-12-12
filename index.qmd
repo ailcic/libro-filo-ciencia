@@ -1,5 +1,8 @@
 ---
 title: "Sobre este libro"
+# La portada muestra la fecha de compilación del sitio, no la de un capítulo.
+language:
+  title-block-published: "Sitio actualizado"
 ---
 
 Este libro es un texto de filosofía general de las ciencias, escrito en abierto
