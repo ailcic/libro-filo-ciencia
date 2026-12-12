@@ -1,6 +1,7 @@
 ---
 title: "Capítulo 4. La explicación científica: de la cobertura legal a los modelos, los mecanismos y la comprensión"
 date: "2026-09-04"
+date-modified: "2026-09-13"
 ---
 
 > *Una teoría física no es una explicación; es un sistema de proposiciones matemáticas cuyo objeto es representar tan simple, tan completa y tan exactamente como sea posible un conjunto de leyes experimentales.*

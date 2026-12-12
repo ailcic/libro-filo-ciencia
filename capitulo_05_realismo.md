@@ -1,6 +1,7 @@
 ---
 title: "Capítulo 5. El realismo y sus alternativas: entidades, estabilidad y la productividad de los efectos"
 date: "2026-07-06"
+date-modified: "2026-09-13"
 ---
 
 > *En lo que a mí respecta, si se puede rociar con ellos, entonces son reales.*

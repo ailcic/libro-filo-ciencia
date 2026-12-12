@@ -40,6 +40,11 @@ book:
     - referencias.qmd
 
 lang: es
+# Rótulos de las dos fechas de cada capítulo: `date:` (original, no se toca) y
+# `date-modified:` (se actualiza a mano al publicar una revisión del capítulo).
+language:
+  title-block-published: "Publicación original"
+  title-block-modified: "Última versión de este capítulo"
 csl: apa.csl
 bibliography: referencias.bib
 link-citations: true

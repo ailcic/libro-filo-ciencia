@@ -7,7 +7,7 @@ Convenciones del proyecto, para no volver a averiguarlas:
 - Un archivo por capítulo (`capitulo_NN_tema.md`). **Una sola bibliografía, `referencias.bib`**, para todo el libro: una clave por obra (formato `autorAÑOpalabra`), definida una única vez aunque la obra se cite en varios capítulos.
 - Pandoc Markdown (Quarto lo trae embebido), citas autor-fecha `[@clave]`, **secciones con `## §N. Título`**, énfasis con `*cursiva*`.
 - El título del capítulo va en el `title:` del YAML y **no** como encabezado en el cuerpo: en un libro Quarto un `#` en el cuerpo significa capítulo nuevo.
-- El encabezado YAML de cada capítulo lleva solo `title:` y `date:`. Bibliografía, estilo de cita, idioma y formatos se declaran una vez en `_quarto.yml`.
+- El encabezado YAML de cada capítulo lleva solo `title:`, `date:` (publicación original; no se toca) y `date-modified:` (última versión publicada; se actualiza a mano al publicar una revisión del capítulo, junto con la entrada en esta bitácora). Bibliografía, estilo de cita, idioma y formatos se declaran una vez en `_quarto.yml`.
 - Ningún capítulo escribe su sección de referencias a mano: Quarto la agrega al final de cada capítulo en el HTML, y en el PDF la bibliografía aparece una sola vez, en `referencias.qmd`.
 - Cada capítulo cierra indicando sus prolongaciones en la segunda parte (plan de la obra: capítulo 1, §7).
 - Énfasis solo con *cursiva*: los capítulos de la primera parte no usan negrita ni subtítulos de nivel 3; cada sección es prosa continua bajo `## §N. Título`.
@@ -35,6 +35,30 @@ Convenciones del proyecto, para no volver a averiguarlas:
 | 09 | Valores, comunidad y sociedad | escrito — remisiones 2026-09-13 |
 | 10–12 | Estilos de razonamiento; simulación; abstracción e infraestructura | borradores 2026-09-13, fuera del libro |
 | 13–18 | Resto de la segunda parte + epílogo | pendientes |
+
+---
+
+## 2026-12-12 — Dos fechas por capítulo: publicación original y última versión
+
+**Archivos modificados**
+
+- `capitulo_00` a `capitulo_09` — campo nuevo `date-modified:` en el encabezado: 2026-12-12 en el capítulo 1 y 2026-09-13 (versión 0.1) en los demás.
+- `capitulo_03_giro_historicista.md`, `capitulo_07_modelos_evolucion.md` — `date:` vuelve a 2026-07-06, la fecha que tenían antes de que la reescritura de septiembre la reemplazara.
+- `_quarto.yml` — rótulos «Publicación original» y «Última versión de este capítulo».
+- `index.qmd` — la portada muestra la fecha de compilación, así que su rótulo pasa a ser «Sitio actualizado».
+- `BITACORA.md` — esta entrada y la convención sobre el encabezado YAML.
+
+**Motivo**
+
+El capítulo 1 revisado seguía mostrando en el sitio solo «6 de julio de 2026», sin indicio de que el texto era nuevo.
+
+**Verificaciones hechas**
+
+- `quarto render` (1.10.18) compila HTML y PDF sin errores. Los diez capítulos muestran las dos fechas en el HTML; en el PDF no aparecen.
+
+**Pendientes que este trabajo dejó planteados**
+
+1. Decidir cuándo se regenera el PDF publicado. Por ahora sigue como estaba: en cada *push* a `main`.
 
 ---
 

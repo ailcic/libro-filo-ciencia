@@ -1,6 +1,7 @@
 ---
 title: "Capítulo 1. Conocer científicamente: representar, intervenir, historizar"
 date: "2026-07-06"
+date-modified: "2026-12-12"
 ---
 
 ## §1. El problema: la imagen de la ciencia
